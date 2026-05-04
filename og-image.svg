@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e0000"/>
+      <stop offset="100%" stop-color="#8B0000"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect y="618" width="1200" height="12" fill="#D4AF37"/>
+  <g transform="translate(530, 110)">
+    <rect x="0" y="0" width="140" height="180" rx="14" fill="#FBF6E9" stroke="#D4AF37" stroke-width="4"/>
+    <rect x="0" y="158" width="140" height="22" rx="6" fill="#9a8b65" opacity="0.45"/>
+    <text x="70" y="124" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="110" font-weight="700" fill="#8B0000">中</text>
+  </g>
+  <text x="600" y="380" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="78" font-weight="700" fill="#E6C667">Red Dragon Mahjong</text>
+  <text x="600" y="445" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="34" fill="#FBF6E9" opacity="0.92">Hong Kong style mahjong, played socially in Orange County</text>
+</svg>
